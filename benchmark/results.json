@@ -15,7 +15,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 13 of batch 158 breaks the step; everything else works on the same weights.",
   "replayed": 826,
-  "seconds": 3.05
+  "seconds": 3.95
  },
  {
   "fault": "one corrupt example",
@@ -33,7 +33,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 18 of batch 94 breaks the step; everything else works on the same weights.",
   "replayed": 506,
-  "seconds": 1.86
+  "seconds": 2.45
  },
  {
   "fault": "one corrupt example",
@@ -51,7 +51,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 2 of batch 74 breaks the step; everything else works on the same weights.",
   "replayed": 404,
-  "seconds": 1.54
+  "seconds": 1.89
  },
  {
   "fault": "one corrupt example",
@@ -69,7 +69,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 18 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 2.38
+  "seconds": 3.09
  },
  {
   "fault": "one corrupt example",
@@ -87,7 +87,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 9 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 2.25
+  "seconds": 2.65
  },
  {
   "fault": "one corrupt example",
@@ -105,7 +105,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 13 of batch 158 breaks the step; everything else works on the same weights.",
   "replayed": 827,
-  "seconds": 0.52
+  "seconds": 0.89
  },
  {
   "fault": "one corrupt example",
@@ -123,7 +123,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 18 of batch 94 breaks the step; everything else works on the same weights.",
   "replayed": 506,
-  "seconds": 0.34
+  "seconds": 0.54
  },
  {
   "fault": "one corrupt example",
@@ -141,7 +141,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 2 of batch 74 breaks the step; everything else works on the same weights.",
   "replayed": 405,
-  "seconds": 0.27
+  "seconds": 0.75
  },
  {
   "fault": "one corrupt example",
@@ -159,7 +159,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 18 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 0.4
+  "seconds": 0.85
  },
  {
   "fault": "one corrupt example",
@@ -177,7 +177,7 @@
   "explanation": "clone turns infinity into NaN",
   "summary": "the data. Example 9 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 0.41
+  "seconds": 0.57
  },
  {
   "fault": "impossible label",
@@ -195,7 +195,7 @@
   "explanation": "log of -4",
   "summary": "the data. Example 2 of batch 158 breaks the step; everything else works on the same weights.",
   "replayed": 825,
-  "seconds": 0.53
+  "seconds": 1.69
  },
  {
   "fault": "impossible label",
@@ -213,7 +213,7 @@
   "explanation": "log of -4",
   "summary": "the data. Examples 4, 7, 16 of batch 94 break the step; everything else works on the same weights.",
   "replayed": 521,
-  "seconds": 0.34
+  "seconds": 0.48
  },
  {
   "fault": "impossible label",
@@ -231,7 +231,7 @@
   "explanation": "log of -4",
   "summary": "the data. Example 5 of batch 74 breaks the step; everything else works on the same weights.",
   "replayed": 406,
-  "seconds": 0.27
+  "seconds": 0.36
  },
  {
   "fault": "impossible label",
@@ -249,7 +249,7 @@
   "explanation": "log of 0",
   "summary": "the data. Examples 8, 23, 30 of batch 120 break the step; everything else works on the same weights.",
   "replayed": 654,
-  "seconds": 0.48
+  "seconds": 0.58
  },
  {
   "fault": "impossible label",
@@ -267,7 +267,7 @@
   "explanation": "log of -4",
   "summary": "the data. Example 6 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 0.4
+  "seconds": 0.65
  },
  {
   "fault": "nothing to attend to",
@@ -285,7 +285,7 @@
   "explanation": "softmax over a row in which everything is masked out (all -infinity)",
   "summary": "the data. Example 13 of batch 158 breaks the step; everything else works on the same weights.",
   "replayed": 827,
-  "seconds": 6.01
+  "seconds": 5.69
  },
  {
   "fault": "nothing to attend to",
@@ -303,7 +303,7 @@
   "explanation": "softmax over a row in which everything is masked out (all -infinity)",
   "summary": "the data. Example 2 of batch 94 breaks the step; everything else works on the same weights.",
   "replayed": 505,
-  "seconds": 3.84
+  "seconds": 3.71
  },
  {
   "fault": "nothing to attend to",
@@ -321,7 +321,7 @@
   "explanation": "softmax over a row in which everything is masked out (all -infinity)",
   "summary": "the data. Example 2 of batch 74 breaks the step; everything else works on the same weights.",
   "replayed": 405,
-  "seconds": 3.03
+  "seconds": 2.6
  },
  {
   "fault": "nothing to attend to",
@@ -339,7 +339,7 @@
   "explanation": "softmax over a row in which everything is masked out (all -infinity)",
   "summary": "the data. Example 4 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 635,
-  "seconds": 4.7
+  "seconds": 8.25
  },
  {
   "fault": "nothing to attend to",
@@ -357,7 +357,7 @@
   "explanation": "softmax over a row in which everything is masked out (all -infinity)",
   "summary": "the data. Example 9 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 4.79
+  "seconds": 8.45
  },
  {
   "fault": "no targets",
@@ -375,7 +375,7 @@
   "explanation": "cross-entropy with no targets left (all ignored)",
   "summary": "the data. Batch 158 breaks the step; everything else works on the same weights.",
   "replayed": 876,
-  "seconds": 6.17
+  "seconds": 12.09
  },
  {
   "fault": "no targets",
@@ -393,7 +393,7 @@
   "explanation": "cross-entropy with no targets left (all ignored)",
   "summary": "the data. Batch 94 breaks the step; everything else works on the same weights.",
   "replayed": 556,
-  "seconds": 3.93
+  "seconds": 7.08
  },
  {
   "fault": "no targets",
@@ -411,7 +411,7 @@
   "explanation": "cross-entropy with no targets left (all ignored)",
   "summary": "the data. Batch 74 breaks the step; everything else works on the same weights.",
   "replayed": 456,
-  "seconds": 3.19
+  "seconds": 6.92
  },
  {
   "fault": "no targets",
@@ -429,7 +429,7 @@
   "explanation": "cross-entropy with no targets left (all ignored)",
   "summary": "the data. Batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 686,
-  "seconds": 4.77
+  "seconds": 9.74
  },
  {
   "fault": "no targets",
@@ -447,7 +447,7 @@
   "explanation": "cross-entropy with no targets left (all ignored)",
   "summary": "the data. Batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 686,
-  "seconds": 4.79
+  "seconds": 9.01
  },
  {
   "fault": "learning rate too high",
@@ -462,10 +462,10 @@
   "culprit": null,
   "examples": null,
   "origin": null,
-  "explanation": "in the gradient: native_layer_norm_backward turns finite numbers into NaN",
+  "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "unstable optimisation. No single batch is to blame, and a lower learning rate prevents the failure.",
-  "replayed": 73,
-  "seconds": 0.54
+  "replayed": 70,
+  "seconds": 1.39
  },
  {
   "fault": "learning rate too high",
@@ -482,8 +482,8 @@
   "origin": null,
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "unstable optimisation. No single batch is to blame, and a lower learning rate prevents the failure.",
-  "replayed": 57,
-  "seconds": 0.47
+  "replayed": 55,
+  "seconds": 1.16
  },
  {
   "fault": "learning rate too high",
@@ -498,10 +498,10 @@
   "culprit": null,
   "examples": null,
   "origin": null,
-  "explanation": "native_layer_norm turns finite numbers into NaN",
+  "explanation": "bmm gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and a lower learning rate prevents the failure.",
   "replayed": 70,
-  "seconds": 0.52
+  "seconds": 1.39
  },
  {
   "fault": "learning rate too high",
@@ -516,10 +516,10 @@
   "culprit": null,
   "examples": null,
   "origin": null,
-  "explanation": "bmm gives a number beyond the largest float32 (3.4e+38)",
+  "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "unstable optimisation. No single batch is to blame, and a lower learning rate prevents the failure.",
   "replayed": 81,
-  "seconds": 0.59
+  "seconds": 1.6
  },
  {
   "fault": "learning rate too high",
@@ -537,7 +537,7 @@
   "explanation": "in the gradient: native_layer_norm_backward turns finite numbers into NaN",
   "summary": "unstable optimisation. No single batch is to blame, and a lower learning rate prevents the failure.",
   "replayed": 57,
-  "seconds": 0.44
+  "seconds": 1.04
  },
  {
   "fault": "learning rate too high",
@@ -555,7 +555,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and a lower learning rate prevents the failure.",
   "replayed": 81,
-  "seconds": 0.24
+  "seconds": 0.66
  },
  {
   "fault": "learning rate too high",
@@ -573,7 +573,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and a lower learning rate prevents the failure.",
   "replayed": 70,
-  "seconds": 0.22
+  "seconds": 0.6
  },
  {
   "fault": "learning rate too high",
@@ -591,7 +591,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and a lower learning rate prevents the failure.",
   "replayed": 72,
-  "seconds": 0.23
+  "seconds": 0.57
  },
  {
   "fault": "learning rate too high",
@@ -609,7 +609,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and a lower learning rate prevents the failure.",
   "replayed": 70,
-  "seconds": 0.23
+  "seconds": 0.58
  },
  {
   "fault": "learning rate too high",
@@ -635,7 +635,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
   "replayed": 78,
-  "seconds": 0.05
+  "seconds": 0.16
  },
  {
   "fault": "learning rate too high",
@@ -653,7 +653,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
   "replayed": 77,
-  "seconds": 0.05
+  "seconds": 0.1
  },
  {
   "fault": "learning rate too high",
@@ -671,7 +671,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
   "replayed": 77,
-  "seconds": 0.05
+  "seconds": 0.09
  },
  {
   "fault": "learning rate too high",
@@ -689,7 +689,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
   "replayed": 86,
-  "seconds": 0.06
+  "seconds": 0.18
  },
  {
   "fault": "learning rate too high",
@@ -707,7 +707,7 @@
   "explanation": "mean gives a number beyond the largest float32 (3.4e+38)",
   "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
   "replayed": 78,
-  "seconds": 0.05
+  "seconds": 0.1
  },
  {
   "fault": "schedule glitch",
@@ -725,7 +725,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 158. The batch is not to blame: any other batch does the same damage.",
   "replayed": 2112,
-  "seconds": 12.63
+  "seconds": 16.14
  },
  {
   "fault": "schedule glitch",
@@ -743,7 +743,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 94. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1183,
-  "seconds": 7.23
+  "seconds": 6.36
  },
  {
   "fault": "schedule glitch",
@@ -761,7 +761,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 74. The batch is not to blame: any other batch does the same damage.",
   "replayed": 941,
-  "seconds": 5.75
+  "seconds": 5.09
  },
  {
   "fault": "schedule glitch",
@@ -779,7 +779,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 120. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1494,
-  "seconds": 9.02
+  "seconds": 11.0
  },
  {
   "fault": "schedule glitch",
@@ -797,7 +797,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 120. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1494,
-  "seconds": 9.06
+  "seconds": 11.86
  },
  {
   "fault": "schedule glitch",
@@ -815,7 +815,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 158. The batch is not to blame: any other batch does the same damage.",
   "replayed": 2112,
-  "seconds": 6.77
+  "seconds": 12.89
  },
  {
   "fault": "schedule glitch",
@@ -833,7 +833,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 94. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1183,
-  "seconds": 3.8
+  "seconds": 8.81
  },
  {
   "fault": "schedule glitch",
@@ -851,7 +851,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 74. The batch is not to blame: any other batch does the same damage.",
   "replayed": 941,
-  "seconds": 3.07
+  "seconds": 7.6
  },
  {
   "fault": "schedule glitch",
@@ -869,7 +869,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 120. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1494,
-  "seconds": 4.61
+  "seconds": 11.87
  },
  {
   "fault": "schedule glitch",
@@ -887,7 +887,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 120. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1494,
-  "seconds": 4.62
+  "seconds": 12.77
  },
  {
   "fault": "schedule glitch",
@@ -905,7 +905,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 158. The batch is not to blame: any other batch does the same damage.",
   "replayed": 2112,
-  "seconds": 0.99
+  "seconds": 4.17
  },
  {
   "fault": "schedule glitch",
@@ -923,7 +923,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 94. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1183,
-  "seconds": 0.54
+  "seconds": 1.72
  },
  {
   "fault": "schedule glitch",
@@ -941,7 +941,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 74. The batch is not to blame: any other batch does the same damage.",
   "replayed": 941,
-  "seconds": 0.45
+  "seconds": 1.25
  },
  {
   "fault": "schedule glitch",
@@ -959,7 +959,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 120. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1494,
-  "seconds": 0.71
+  "seconds": 2.42
  },
  {
   "fault": "schedule glitch",
@@ -977,7 +977,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the learning rate, which jumped from 0.05 to 1e+30 at step 120. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1494,
-  "seconds": 0.73
+  "seconds": 1.73
  },
  {
   "fault": "half precision overflow",
@@ -995,7 +995,7 @@
   "explanation": "mm gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32. It is set off by example 26 of batch 158.",
   "replayed": 998,
-  "seconds": 0.78
+  "seconds": 2.9
  },
  {
   "fault": "half precision overflow",
@@ -1013,7 +1013,7 @@
   "explanation": "mm gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32. It is set off by example 4 of batch 94.",
   "replayed": 612,
-  "seconds": 0.49
+  "seconds": 1.92
  },
  {
   "fault": "half precision overflow",
@@ -1031,7 +1031,7 @@
   "explanation": "mm gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32. It is set off by example 5 of batch 74.",
   "replayed": 493,
-  "seconds": 0.4
+  "seconds": 2.43
  },
  {
   "fault": "half precision overflow",
@@ -1049,7 +1049,7 @@
   "explanation": "mm gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32. It is set off by example 8 of batch 120.",
   "replayed": 768,
-  "seconds": 0.61
+  "seconds": 2.36
  },
  {
   "fault": "half precision overflow",
@@ -1067,7 +1067,7 @@
   "explanation": "mm gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32. It is set off by example 19 of batch 120.",
   "replayed": 770,
-  "seconds": 0.6
+  "seconds": 3.15
  },
  {
   "fault": "unlucky draw",
@@ -1085,7 +1085,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 14, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 95,
-  "seconds": 0.37
+  "seconds": 1.38
  },
  {
   "fault": "unlucky draw",
@@ -1103,7 +1103,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 165, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 850,
-  "seconds": 3.14
+  "seconds": 9.95
  },
  {
   "fault": "unlucky draw",
@@ -1121,7 +1121,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 154, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 795,
-  "seconds": 2.91
+  "seconds": 9.0
  },
  {
   "fault": "unlucky draw",
@@ -1139,7 +1139,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 120, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 625,
-  "seconds": 2.33
+  "seconds": 7.81
  },
  {
   "fault": "unlucky draw",
@@ -1157,7 +1157,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 83, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 440,
-  "seconds": 1.62
+  "seconds": 5.31
  },
  {
   "fault": "unlucky draw",
@@ -1175,7 +1175,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 59, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 320,
-  "seconds": 0.29
+  "seconds": 0.76
  },
  {
   "fault": "unlucky draw",
@@ -1193,7 +1193,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 9, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 67,
-  "seconds": 0.07
+  "seconds": 0.32
  },
  {
   "fault": "unlucky draw",
@@ -1211,7 +1211,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 87, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 460,
-  "seconds": 0.31
+  "seconds": 1.34
  },
  {
   "fault": "unlucky draw",
@@ -1229,7 +1229,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 3, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 29,
-  "seconds": 0.04
+  "seconds": 0.13
  },
  {
   "fault": "unlucky draw",
@@ -1247,7 +1247,7 @@
   "explanation": "0 divided by 0",
   "summary": "the random numbers drawn in step 110, by dropout, augmentation or noise. The same batch on the same weights works with others.",
   "replayed": 575,
-  "seconds": 0.37
+  "seconds": 1.3
  },
  {
   "fault": "weights changed from outside",
@@ -1265,7 +1265,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 159, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 479,
-  "seconds": 3.6
+  "seconds": 8.58
  },
  {
   "fault": "weights changed from outside",
@@ -1283,7 +1283,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 95, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 287,
-  "seconds": 2.21
+  "seconds": 4.43
  },
  {
   "fault": "weights changed from outside",
@@ -1301,7 +1301,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 75, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 227,
-  "seconds": 1.68
+  "seconds": 3.43
  },
  {
   "fault": "weights changed from outside",
@@ -1319,7 +1319,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 2.76
+  "seconds": 6.27
  },
  {
   "fault": "weights changed from outside",
@@ -1337,7 +1337,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 2.79
+  "seconds": 6.17
  },
  {
   "fault": "weights changed from outside",
@@ -1355,7 +1355,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 159, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 479,
-  "seconds": 2.01
+  "seconds": 6.39
  },
  {
   "fault": "weights changed from outside",
@@ -1373,7 +1373,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 95, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 287,
-  "seconds": 1.16
+  "seconds": 2.32
  },
  {
   "fault": "weights changed from outside",
@@ -1391,7 +1391,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 75, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 227,
-  "seconds": 0.93
+  "seconds": 3.18
  },
  {
   "fault": "weights changed from outside",
@@ -1409,7 +1409,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 1.5
+  "seconds": 2.97
  },
  {
   "fault": "weights changed from outside",
@@ -1427,7 +1427,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 1.55
+  "seconds": 3.27
  },
  {
   "fault": "weights changed from outside",
@@ -1445,7 +1445,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 159, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 479,
-  "seconds": 0.31
+  "seconds": 1.4
  },
  {
   "fault": "weights changed from outside",
@@ -1463,7 +1463,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 95, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 287,
-  "seconds": 0.18
+  "seconds": 0.71
  },
  {
   "fault": "weights changed from outside",
@@ -1481,7 +1481,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 75, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 227,
-  "seconds": 0.16
+  "seconds": 0.43
  },
  {
   "fault": "weights changed from outside",
@@ -1499,7 +1499,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 0.25
+  "seconds": 0.7
  },
  {
   "fault": "weights changed from outside",
@@ -1517,7 +1517,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 0.28
+  "seconds": 0.76
  },
  {
   "fault": "delayed poison",
@@ -1535,7 +1535,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the data, with a delay. Batch 158 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 2126,
-  "seconds": 14.41
+  "seconds": 27.59
  },
  {
   "fault": "delayed poison",
@@ -1553,7 +1553,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the data, with a delay. Batch 94 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 1197,
-  "seconds": 8.6
+  "seconds": 12.39
  },
  {
   "fault": "delayed poison",
@@ -1571,7 +1571,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the data, with a delay. Batch 74 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 955,
-  "seconds": 7.06
+  "seconds": 11.98
  },
  {
   "fault": "delayed poison",
@@ -1589,7 +1589,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the data, with a delay. Batch 120 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 1508,
-  "seconds": 10.57
+  "seconds": 18.57
  },
  {
   "fault": "delayed poison",
@@ -1607,7 +1607,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the data, with a delay. Batch 120 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 1508,
-  "seconds": 9.56
+  "seconds": 17.96
  },
  {
   "fault": "delayed poison",
@@ -1625,7 +1625,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 158 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 2126,
-  "seconds": 7.04
+  "seconds": 15.73
  },
  {
   "fault": "delayed poison",
@@ -1643,7 +1643,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 94 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 1197,
-  "seconds": 3.92
+  "seconds": 9.7
  },
  {
   "fault": "delayed poison",
@@ -1661,7 +1661,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 74 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 955,
-  "seconds": 3.14
+  "seconds": 4.88
  },
  {
   "fault": "delayed poison",
@@ -1679,7 +1679,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 120 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 1508,
-  "seconds": 4.86
+  "seconds": 6.35
  },
  {
   "fault": "delayed poison",
@@ -1697,7 +1697,7 @@
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 120 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 1508,
-  "seconds": 4.86
+  "seconds": 6.31
  },
  {
   "fault": "delayed poison",
@@ -1715,7 +1715,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 158 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 2126,
-  "seconds": 1.08
+  "seconds": 2.12
  },
  {
   "fault": "delayed poison",
@@ -1733,7 +1733,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 94 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 1197,
-  "seconds": 0.59
+  "seconds": 0.76
  },
  {
   "fault": "delayed poison",
@@ -1751,7 +1751,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 74 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 955,
-  "seconds": 0.48
+  "seconds": 0.92
  },
  {
   "fault": "delayed poison",
@@ -1769,7 +1769,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 120 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 1508,
-  "seconds": 0.72
+  "seconds": 1.09
  },
  {
   "fault": "delayed poison",
@@ -1787,7 +1787,7 @@
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
   "summary": "the data, with a delay. Batch 120 ruined the weights, 1 step before the failure showed. Any other batch in its place would have been fine.",
   "replayed": 1508,
-  "seconds": 0.74
+  "seconds": 1.33
  },
  {
   "fault": "constant feature",
@@ -1805,7 +1805,7 @@
   "explanation": "0 divided by 0",
   "summary": "the data. Batch 158 breaks the step; everything else works on the same weights.",
   "replayed": 940,
-  "seconds": 0.65
+  "seconds": 1.18
  },
  {
   "fault": "constant feature",
@@ -1823,7 +1823,7 @@
   "explanation": "0 divided by 0",
   "summary": "the data. Batch 94 breaks the step; everything else works on the same weights.",
   "replayed": 620,
-  "seconds": 0.42
+  "seconds": 0.83
  },
  {
   "fault": "constant feature",
@@ -1841,7 +1841,7 @@
   "explanation": "0 divided by 0",
   "summary": "the data. Batch 74 breaks the step; everything else works on the same weights.",
   "replayed": 520,
-  "seconds": 0.42
+  "seconds": 0.49
  },
  {
   "fault": "constant feature",
@@ -1859,7 +1859,7 @@
   "explanation": "0 divided by 0",
   "summary": "the data. Batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 750,
-  "seconds": 0.57
+  "seconds": 0.71
  },
  {
   "fault": "constant feature",
@@ -1877,7 +1877,7 @@
   "explanation": "0 divided by 0",
   "summary": "the data. Batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 750,
-  "seconds": 0.54
+  "seconds": 0.68
  },
  {
   "fault": "twins",
@@ -1895,7 +1895,7 @@
   "explanation": "in the gradient: division by 0",
   "summary": "the data. Examples 2, 26 of batch 158 break the step; everything else works on the same weights.",
   "replayed": 875,
-  "seconds": 0.78
+  "seconds": 2.35
  },
  {
   "fault": "twins",
@@ -1913,7 +1913,7 @@
   "explanation": "in the gradient: division by 0",
   "summary": "the data. Examples 4, 16 of batch 94 break the step; everything else works on the same weights.",
   "replayed": 557,
-  "seconds": 0.53
+  "seconds": 1.47
  },
  {
   "fault": "twins",
@@ -1931,7 +1931,7 @@
   "explanation": "in the gradient: division by 0",
   "summary": "the data. Examples 5, 23 of batch 74 break the step; everything else works on the same weights.",
   "replayed": 453,
-  "seconds": 0.41
+  "seconds": 0.62
  },
  {
   "fault": "twins",
@@ -1949,7 +1949,7 @@
   "explanation": "in the gradient: division by 0",
   "summary": "the data. Examples 8, 23 of batch 120 break the step; everything else works on the same weights.",
   "replayed": 684,
-  "seconds": 0.61
+  "seconds": 0.9
  },
  {
   "fault": "twins",
@@ -1967,7 +1967,7 @@
   "explanation": "in the gradient: division by 0",
   "summary": "the data. Examples 6, 19 of batch 120 break the step; everything else works on the same weights.",
   "replayed": 684,
-  "seconds": 0.65
+  "seconds": 1.46
  },
  {
   "fault": "label out of range",
@@ -1985,7 +1985,7 @@
   "explanation": "",
   "summary": "the data. Example 13 of batch 158 breaks the step; everything else works on the same weights.",
   "replayed": 826,
-  "seconds": 2.92
+  "seconds": 3.34
  },
  {
   "fault": "label out of range",
@@ -2003,7 +2003,7 @@
   "explanation": "",
   "summary": "the data. Example 18 of batch 94 breaks the step; everything else works on the same weights.",
   "replayed": 506,
-  "seconds": 1.76
+  "seconds": 3.23
  },
  {
   "fault": "label out of range",
@@ -2021,7 +2021,7 @@
   "explanation": "",
   "summary": "the data. Example 2 of batch 74 breaks the step; everything else works on the same weights.",
   "replayed": 404,
-  "seconds": 1.4
+  "seconds": 2.22
  },
  {
   "fault": "label out of range",
@@ -2039,7 +2039,7 @@
   "explanation": "",
   "summary": "the data. Example 18 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 2.25
+  "seconds": 2.69
  },
  {
   "fault": "label out of range",
@@ -2057,7 +2057,7 @@
   "explanation": "",
   "summary": "the data. Example 9 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 2.31
+  "seconds": 3.78
  },
  {
   "fault": "flipped bit",
@@ -2075,7 +2075,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 159, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 479,
-  "seconds": 3.59
+  "seconds": 3.03
  },
  {
   "fault": "flipped bit",
@@ -2093,7 +2093,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 95, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 287,
-  "seconds": 2.12
+  "seconds": 2.7
  },
  {
   "fault": "flipped bit",
@@ -2111,7 +2111,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 75, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 227,
-  "seconds": 1.73
+  "seconds": 1.53
  },
  {
   "fault": "flipped bit",
@@ -2129,7 +2129,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 2.74
+  "seconds": 2.4
  },
  {
   "fault": "flipped bit",
@@ -2147,7 +2147,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 2.82
+  "seconds": 3.5
  },
  {
   "fault": "flipped bit",
@@ -2165,7 +2165,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 159, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 545,
-  "seconds": 2.31
+  "seconds": 2.39
  },
  {
   "fault": "flipped bit",
@@ -2215,7 +2215,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 159, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 479,
-  "seconds": 0.31
+  "seconds": 0.64
  },
  {
   "fault": "flipped bit",
@@ -2233,7 +2233,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 95, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 287,
-  "seconds": 0.2
+  "seconds": 0.47
  },
  {
   "fault": "flipped bit",
@@ -2251,7 +2251,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 75, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 227,
-  "seconds": 0.15
+  "seconds": 0.3
  },
  {
   "fault": "flipped bit",
@@ -2269,7 +2269,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 0.23
+  "seconds": 0.64
  },
  {
   "fault": "flipped bit",
@@ -2287,209 +2287,209 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 121, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 365,
-  "seconds": 0.22
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "gpt",
-  "seed": 0,
-  "truth": "interference",
-  "broke": true,
-  "step": 160,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 160, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 482,
-  "seconds": 3.7
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "gpt",
-  "seed": 1,
-  "truth": "interference",
-  "broke": true,
-  "step": 96,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 96, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 290,
-  "seconds": 2.21
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "gpt",
-  "seed": 2,
-  "truth": "interference",
-  "broke": true,
-  "step": 76,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 76, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 230,
-  "seconds": 1.74
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "gpt",
-  "seed": 3,
-  "truth": "interference",
-  "broke": true,
-  "step": 122,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 368,
-  "seconds": 2.77
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "gpt",
-  "seed": 4,
-  "truth": "interference",
-  "broke": true,
-  "step": 122,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 368,
-  "seconds": 2.8
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "pictures",
-  "seed": 0,
-  "truth": "interference",
-  "broke": true,
-  "step": 160,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 160, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 482,
-  "seconds": 1.99
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "pictures",
-  "seed": 1,
-  "truth": "interference",
-  "broke": true,
-  "step": 96,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 96, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 290,
-  "seconds": 1.19
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "pictures",
-  "seed": 2,
-  "truth": "interference",
-  "broke": true,
-  "step": 76,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 76, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 230,
-  "seconds": 0.95
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "pictures",
-  "seed": 3,
-  "truth": "interference",
-  "broke": true,
-  "step": 122,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 368,
-  "seconds": 1.46
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "pictures",
-  "seed": 4,
-  "truth": "interference",
-  "broke": true,
-  "step": 122,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 368,
-  "seconds": 1.48
- },
- {
-  "fault": "damaged optimizer state",
-  "stage": "held out",
-  "task": "prices",
-  "seed": 0,
-  "truth": "interference",
-  "broke": true,
-  "step": 160,
-  "cause": "interference",
-  "right": true,
-  "culprit": false,
-  "examples": null,
-  "origin": null,
-  "explanation": "",
-  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 160, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
-  "replayed": 482,
   "seconds": 0.32
  },
  {
   "fault": "damaged optimizer state",
   "stage": "held out",
+  "task": "gpt",
+  "seed": 0,
+  "truth": "interference",
+  "broke": true,
+  "step": 160,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 160, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 482,
+  "seconds": 3.23
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "gpt",
+  "seed": 1,
+  "truth": "interference",
+  "broke": true,
+  "step": 96,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 96, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 290,
+  "seconds": 1.97
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "gpt",
+  "seed": 2,
+  "truth": "interference",
+  "broke": true,
+  "step": 76,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 76, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 230,
+  "seconds": 2.01
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "gpt",
+  "seed": 3,
+  "truth": "interference",
+  "broke": true,
+  "step": 122,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 368,
+  "seconds": 2.54
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "gpt",
+  "seed": 4,
+  "truth": "interference",
+  "broke": true,
+  "step": 122,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 368,
+  "seconds": 2.27
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "pictures",
+  "seed": 0,
+  "truth": "interference",
+  "broke": true,
+  "step": 160,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 160, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 482,
+  "seconds": 2.25
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "pictures",
+  "seed": 1,
+  "truth": "interference",
+  "broke": true,
+  "step": 96,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 96, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 290,
+  "seconds": 1.34
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "pictures",
+  "seed": 2,
+  "truth": "interference",
+  "broke": true,
+  "step": 76,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 76, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 230,
+  "seconds": 1.05
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "pictures",
+  "seed": 3,
+  "truth": "interference",
+  "broke": true,
+  "step": 122,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 368,
+  "seconds": 1.69
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "pictures",
+  "seed": 4,
+  "truth": "interference",
+  "broke": true,
+  "step": 122,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 368,
+  "seconds": 1.54
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
+  "task": "prices",
+  "seed": 0,
+  "truth": "interference",
+  "broke": true,
+  "step": 160,
+  "cause": "interference",
+  "right": true,
+  "culprit": false,
+  "examples": null,
+  "origin": null,
+  "explanation": "",
+  "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 160, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
+  "replayed": 482,
+  "seconds": 0.53
+ },
+ {
+  "fault": "damaged optimizer state",
+  "stage": "held out",
   "task": "prices",
   "seed": 1,
   "truth": "interference",
@@ -2503,7 +2503,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 96, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 290,
-  "seconds": 0.19
+  "seconds": 0.29
  },
  {
   "fault": "damaged optimizer state",
@@ -2521,7 +2521,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 76, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 230,
-  "seconds": 0.16
+  "seconds": 0.24
  },
  {
   "fault": "damaged optimizer state",
@@ -2539,7 +2539,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 368,
-  "seconds": 0.25
+  "seconds": 0.67
  },
  {
   "fault": "damaged optimizer state",
@@ -2557,7 +2557,7 @@
   "explanation": "",
   "summary": "something outside the training step. Replaying every step from 0 reproduces the recorded losses to the last bit until step 122, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step.",
   "replayed": 368,
-  "seconds": 0.23
+  "seconds": 0.34
  },
  {
   "fault": "confident mistake",
@@ -2575,7 +2575,7 @@
   "explanation": "log of 0",
   "summary": "the data. Example 13 of batch 158 breaks the step; everything else works on the same weights.",
   "replayed": 826,
-  "seconds": 3.05
+  "seconds": 3.51
  },
  {
   "fault": "confident mistake",
@@ -2593,7 +2593,7 @@
   "explanation": "log of 0",
   "summary": "the data. Example 18 of batch 94 breaks the step; everything else works on the same weights.",
   "replayed": 506,
-  "seconds": 1.87
+  "seconds": 2.53
  },
  {
   "fault": "confident mistake",
@@ -2611,7 +2611,7 @@
   "explanation": "log of 0",
   "summary": "the data. Example 2 of batch 74 breaks the step; everything else works on the same weights.",
   "replayed": 404,
-  "seconds": 1.5
+  "seconds": 1.72
  },
  {
   "fault": "confident mistake",
@@ -2629,7 +2629,7 @@
   "explanation": "log of 0",
   "summary": "the data. Example 18 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 2.34
+  "seconds": 3.15
  },
  {
   "fault": "confident mistake",
@@ -2647,7 +2647,7 @@
   "explanation": "log of 0",
   "summary": "the data. Example 9 of batch 120 breaks the step; everything else works on the same weights.",
   "replayed": 636,
-  "seconds": 2.4
+  "seconds": 3.53
  },
  {
   "fault": "wrong schedule from some step on",
@@ -2665,7 +2665,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 5e+07 at step 158. The batch is not to blame: any other batch does the same damage.",
   "replayed": 2101,
-  "seconds": 13.02
+  "seconds": 11.33
  },
  {
   "fault": "wrong schedule from some step on",
@@ -2683,7 +2683,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 5e+07 at step 94. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1173,
-  "seconds": 7.38
+  "seconds": 6.26
  },
  {
   "fault": "wrong schedule from some step on",
@@ -2701,7 +2701,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 5e+07 at step 74. The batch is not to blame: any other batch does the same damage.",
   "replayed": 931,
-  "seconds": 5.76
+  "seconds": 4.9
  },
  {
   "fault": "wrong schedule from some step on",
@@ -2718,8 +2718,8 @@
   "origin": null,
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 5e+07 at step 120. The batch is not to blame: any other batch does the same damage.",
-  "replayed": 1483,
-  "seconds": 9.32
+  "replayed": 1484,
+  "seconds": 9.15
  },
  {
   "fault": "wrong schedule from some step on",
@@ -2737,7 +2737,7 @@
   "explanation": "native_layer_norm turns finite numbers into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 5e+07 at step 120. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1484,
-  "seconds": 9.41
+  "seconds": 9.77
  },
  {
   "fault": "wrong schedule from some step on",
@@ -2771,7 +2771,7 @@
   "explanation": "in the gradient: native_batch_norm_backward turns infinity into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 5e+07 at step 75. The batch is not to blame: any other batch does the same damage.",
   "replayed": 956,
-  "seconds": 3.16
+  "seconds": 4.25
  },
  {
   "fault": "wrong schedule from some step on",
@@ -2789,7 +2789,7 @@
   "explanation": "in the gradient: native_batch_norm_backward turns infinity into NaN",
   "summary": "the learning rate, which jumped from 0.05 to 5e+07 at step 121. The batch is not to blame: any other batch does the same damage.",
   "replayed": 1509,
-  "seconds": 4.97
+  "seconds": 6.02
  },
  {
   "fault": "wrong schedule from some step on",
@@ -2806,16 +2806,16 @@
   "seed": 0,
   "truth": "instability",
   "broke": true,
-  "step": 31,
-  "cause": "unknown",
-  "right": false,
+  "step": 45,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "native_layer_norm turns finite numbers into NaN",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 353,
-  "seconds": 2.13
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 573,
+  "seconds": 4.91
  },
  {
   "fault": "momentum above one",
@@ -2824,16 +2824,16 @@
   "seed": 1,
   "truth": "instability",
   "broke": true,
-  "step": 31,
-  "cause": "unknown",
-  "right": false,
+  "step": 32,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "native_layer_norm turns finite numbers into NaN",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 352,
-  "seconds": 2.2
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 407,
+  "seconds": 2.66
  },
  {
   "fault": "momentum above one",
@@ -2843,15 +2843,15 @@
   "truth": "instability",
   "broke": true,
   "step": 31,
-  "cause": "unknown",
-  "right": false,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "native_layer_norm turns finite numbers into NaN",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 355,
-  "seconds": 2.36
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 398,
+  "seconds": 3.43
  },
  {
   "fault": "momentum above one",
@@ -2867,9 +2867,9 @@
   "examples": null,
   "origin": null,
   "explanation": "native_layer_norm turns finite numbers into NaN",
-  "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
-  "replayed": 335,
-  "seconds": 2.49
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 378,
+  "seconds": 3.39
  },
  {
   "fault": "momentum above one",
@@ -2878,16 +2878,16 @@
   "seed": 4,
   "truth": "instability",
   "broke": true,
-  "step": 30,
-  "cause": "unknown",
-  "right": false,
+  "step": 31,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "native_layer_norm turns finite numbers into NaN",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 346,
-  "seconds": 2.52
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 398,
+  "seconds": 3.52
  },
  {
   "fault": "momentum above one",
@@ -2903,9 +2903,9 @@
   "examples": null,
   "origin": null,
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
-  "replayed": 252,
-  "seconds": 0.7
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 286,
+  "seconds": 0.84
  },
  {
   "fault": "momentum above one",
@@ -2921,9 +2921,9 @@
   "examples": null,
   "origin": null,
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
-  "replayed": 225,
-  "seconds": 0.83
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 256,
+  "seconds": 1.34
  },
  {
   "fault": "momentum above one",
@@ -2932,16 +2932,16 @@
   "seed": 2,
   "truth": "instability",
   "broke": true,
-  "step": 103,
-  "cause": "unknown",
-  "right": false,
+  "step": 101,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "convolution gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 1199,
-  "seconds": 4.23
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 1292,
+  "seconds": 3.54
  },
  {
   "fault": "momentum above one",
@@ -2957,9 +2957,9 @@
   "examples": null,
   "origin": null,
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
-  "replayed": 251,
-  "seconds": 0.9
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 285,
+  "seconds": 1.48
  },
  {
   "fault": "momentum above one",
@@ -2975,9 +2975,9 @@
   "examples": null,
   "origin": null,
   "explanation": "pow gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "unstable optimisation. No single batch is to blame, and gradient clipping prevents the failure.",
-  "replayed": 272,
-  "seconds": 1.22
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 308,
+  "seconds": 1.33
  },
  {
   "fault": "momentum above one",
@@ -2986,16 +2986,16 @@
   "seed": 0,
   "truth": "instability",
   "broke": true,
-  "step": 96,
-  "cause": "unknown",
-  "right": false,
+  "step": 97,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "mean gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 1189,
-  "seconds": 1.05
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 1304,
+  "seconds": 1.68
  },
  {
   "fault": "momentum above one",
@@ -3005,15 +3005,15 @@
   "truth": "instability",
   "broke": true,
   "step": 96,
-  "cause": "unknown",
-  "right": false,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "mean gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 1186,
-  "seconds": 1.03
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 1295,
+  "seconds": 1.62
  },
  {
   "fault": "momentum above one",
@@ -3023,15 +3023,15 @@
   "truth": "instability",
   "broke": true,
   "step": 96,
-  "cause": "unknown",
-  "right": false,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "mean gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 1190,
-  "seconds": 0.77
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 1299,
+  "seconds": 1.12
  },
  {
   "fault": "momentum above one",
@@ -3041,15 +3041,15 @@
   "truth": "instability",
   "broke": true,
   "step": 96,
-  "cause": "unknown",
-  "right": false,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "mean gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 1189,
-  "seconds": 0.79
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 1298,
+  "seconds": 1.67
  },
  {
   "fault": "momentum above one",
@@ -3059,15 +3059,15 @@
   "truth": "instability",
   "broke": true,
   "step": 97,
-  "cause": "unknown",
-  "right": false,
+  "cause": "instability",
+  "right": true,
   "culprit": null,
   "examples": null,
   "origin": null,
   "explanation": "mean gives a number beyond the largest float32 (3.4e+38)",
-  "summary": "not found. None of the changes below prevents the failure.",
-  "replayed": 1198,
-  "seconds": 0.77
+  "summary": "an optimizer setting out of range: momentum is 1.6. With momentum 0.9 the same steps survive.",
+  "replayed": 614,
+  "seconds": 0.51
  },
  {
   "fault": "temperature in half precision",
@@ -3085,7 +3085,7 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 979,
-  "seconds": 19.17
+  "seconds": 8.11
  },
  {
   "fault": "temperature in half precision",
@@ -3103,7 +3103,7 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 978,
-  "seconds": 19.06
+  "seconds": 8.43
  },
  {
   "fault": "temperature in half precision",
@@ -3121,7 +3121,7 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 979,
-  "seconds": 19.07
+  "seconds": 7.32
  },
  {
   "fault": "temperature in half precision",
@@ -3139,7 +3139,7 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 982,
-  "seconds": 18.99
+  "seconds": 10.34
  },
  {
   "fault": "temperature in half precision",
@@ -3157,7 +3157,7 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 980,
-  "seconds": 16.75
+  "seconds": 8.22
  },
  {
   "fault": "temperature in half precision",
@@ -3175,7 +3175,7 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 991,
-  "seconds": 8.32
+  "seconds": 4.39
  },
  {
   "fault": "temperature in half precision",
@@ -3193,7 +3193,7 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 991,
-  "seconds": 8.29
+  "seconds": 4.4
  },
  {
   "fault": "temperature in half precision",
@@ -3211,7 +3211,7 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 991,
-  "seconds": 8.24
+  "seconds": 4.71
  },
  {
   "fault": "temperature in half precision",
@@ -3229,7 +3229,7 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 991,
-  "seconds": 7.4
+  "seconds": 4.22
  },
  {
   "fault": "temperature in half precision",
@@ -3247,6 +3247,6 @@
   "explanation": "_to_copy gives a number beyond the largest float16 (6.55e+04)",
   "summary": "a number too large for half precision. The same steps survive in float32.",
   "replayed": 991,
-  "seconds": 7.35
+  "seconds": 4.9
  }
 ]

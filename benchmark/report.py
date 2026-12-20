@@ -38,6 +38,15 @@ def dev():
     return f"On the {len({r['fault'] for r in rows})} kinds of fault used while writing the rules, it names the cause in {share(rows, 'right')} runs."
 
 
+def since():
+    rows = [r for r in json.loads((HERE / "results.json").read_text()) if r["broke"] and r["stage"] == "held out"]
+    wrong = sum(not r["right"] and r["cause"] != "unknown" for r in rows)
+    return (
+        f"On the current code, the same faults get the right cause in {share(rows, 'right')} runs and a wrong one in {wrong}."
+        " That is no longer a test on unseen faults: the missed runs are what prompted the new experiment."
+    )
+
+
 def example():
     run = subprocess.run(
         [sys.executable, "examples/house_prices.py"],
@@ -59,7 +68,7 @@ def fill(text, name, body):
 
 if __name__ == "__main__":
     before = README.read_text()
-    text = fill(fill(before, "held-out", held_out()), "dev", dev())
+    text = fill(fill(fill(before, "held-out", held_out()), "dev", dev()), "since", since())
     if "--check" in sys.argv:
         if text != before:
             sys.exit("README.md does not match the results; run python benchmark/report.py")

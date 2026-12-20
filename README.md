@@ -49,6 +49,7 @@ pip install git+https://github.com/solomonriaz/whynan
 | **the data**, down to the example | other batches work on the same weights; this one works once those examples are swapped for others |
 | **the data, with a delay** | one batch ruined the weights steps before anything showed, and another batch in its place would not have |
 | **the random numbers** | the same batch on the same weights works with other draws of dropout or augmentation |
+| **an optimizer setting** | it is out of range, such as momentum above 1, and the same steps survive once it is back in range |
 | **the learning rate** | it jumped at one step, and any other batch does the same damage there |
 | **half precision** | the same steps survive in float32 |
 | **unstable optimisation** | no single batch is to blame, and a lower learning rate or clipping prevents it |
@@ -85,8 +86,14 @@ were frozen ([`f9e37a4`](../../commit/f9e37a4)), nine new kinds were written, an
 
 It never named a wrong cause. In the ten runs it missed, where the optimizer's momentum had been set above 1, it
 answered "not found". Steps that are off are off by one: a damaged optimizer only shows in the loss of the
-step after next. Since that run, two things have changed: how reports word that case, and the search for the first bad number, which had
-pointed at a gradient where an infinite loss came first.
+step after next. Since that run, three things have changed: how reports word that case, the search for the first bad number, which had
+pointed at a gradient where an infinite loss came first, and a new experiment for settings no optimizer can work with
+(momentum or betas of 1 or more, a negative learning rate, epsilon or weight decay): it replays the steps with those
+settings back in range.
+
+<!-- since -->
+On the current code, the same faults get the right cause in 78 of 78 runs and a wrong one in 0. That is no longer a test on unseen faults: the missed runs are what prompted the new experiment.
+<!-- /since -->
 
 <!-- dev -->
 On the 10 kinds of fault used while writing the rules, it names the cause in 99 of 99 runs.

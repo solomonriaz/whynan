@@ -21,8 +21,10 @@ from .replay import (
     batch_size,
     clip_gradients,
     full_precision,
+    out_of_range,
     scale_learning_rate,
     select,
+    settings_in_range,
     transplant,
 )
 from .state import Record, Snapshot
@@ -110,6 +112,7 @@ class Detective:
         self.records, self.half = list(records), half_precision
         self.notes: list[Experiment] = []
         self.batch_matters = self.unlucky = False
+        self.wrong_settings: list[tuple[str, object, object]] = []
 
     # -- small experiments -------------------------------------------------------------------------------
     def note(self, question: str, answer: str, survived: bool) -> bool:
@@ -328,6 +331,13 @@ class Detective:
             self.remedies["lr"] = self.verdict("a tenth of the learning rate", self.whole_run(scale_learning_rate(0.1)))
         if self.half:
             self.remedies["fp32"] = self.verdict("full precision", self.whole_run(full_precision))
+        failing = next(r for r in self.records if r.step == self.failed.step)
+        self.wrong_settings = out_of_range(failing.settings)
+        if self.wrong_settings:
+            fixes = ", ".join(f"{k} {fixed}" for k, _, fixed in self.wrong_settings)
+            self.remedies["settings"] = self.verdict(
+                f"optimizer settings in range ({fixes})", self.whole_run(settings_in_range)
+            )
 
     def _conclude(self, report: Report, first: Run) -> None:
         r = self.remedies
@@ -342,7 +352,18 @@ class Detective:
             else ""
         )
 
-        if r.get("fp32") and not (r.get("clip") and r.get("lr")):
+        if r.get("settings"):
+            report.cause = "instability"
+            wrong = "; ".join(f"{k} is {v}" for k, v, _ in self.wrong_settings)
+            report.summary = (
+                f"an optimizer setting out of range: {wrong}. With "
+                + ", ".join(f"{k} {fixed}" for k, _, fixed in self.wrong_settings)
+                + " the same steps survive."
+            )
+            report.advice = (
+                "find where that setting is changed: an optimizer's constructor would have refused the value."
+            )
+        elif r.get("fp32") and not (r.get("clip") and r.get("lr")):
             report.cause = "precision"
             report.summary = "a number too large for half precision. The same steps survive in float32" + (
                 f". It is set off by {which}batch {step}." if n else "."

@@ -14,8 +14,10 @@ from whynan.replay import (
     clip_gradients,
     full_precision,
     loss_value,
+    out_of_range,
     scale_learning_rate,
     select,
+    settings_in_range,
     transplant,
 )
 from whynan.state import Dice, Record, Snapshot, World, settings
@@ -153,6 +155,25 @@ def test_changes_are_temporary():
     assert moved["clip"] == pytest.approx(0.5e-3, rel=1e-2)
     player.play(start, [r])
     assert not run.opt._optimizer_step_pre_hooks and not run.opt._optimizer_step_post_hooks
+
+
+def test_settings_out_of_range_are_found_and_repaired_for_the_update_only():
+    assert out_of_range([[{"lr": 0.1, "momentum": 0.9, "betas": (0.9, 0.999), "eps": 1e-8}]]) == []
+    found = out_of_range([[{"momentum": 1.6, "lr": 0.1}, {"momentum": 1.6}], [{"betas": (0.9, 1.2), "eps": -1e-8}]])
+    assert found == [("momentum", 1.6, 0.9), ("betas", (0.9, 1.2), (0.9, 0.999)), ("eps", -1e-8, 1e-8)]
+
+    ends = {}
+    for momentum, change in ((1.6, settings_in_range), (0.9, None), (1.6, None)):
+        run = Run(opt=torch.optim.SGD, lr=0.1)
+        run.opt.param_groups[0]["momentum"] = momentum
+        torch.manual_seed(1)
+        batches = [run.batch(), run.batch()]
+        world = World(run.model, [run.opt])
+        rs = [Record(i, b, Dice.now(), settings(world), 0.0) for i, b in enumerate(batches)]
+        Player(world, run.step).play(Snapshot.take(world, 0), rs, change)
+        assert run.opt.param_groups[0]["momentum"] == momentum
+        ends[(momentum, change is None)] = weights(run.model)
+    assert same(ends[(1.6, False)], ends[(0.9, True)]) and not same(ends[(1.6, False)], ends[(1.6, True)])
 
 
 def test_full_precision_switches_autocast_off_and_back_on():
@@ -305,6 +326,15 @@ def test_meddling_between_steps_is_dated():
 
     report, _ = failing(run, between=meddle)
     assert (report.cause, report.culprit) == ("interference", 64)
+
+
+def test_a_setting_out_of_range_is_named():
+    """Momentum above one: the velocity grows whatever the learning rate, and no batch is to blame."""
+    run = Run(opt=torch.optim.SGD, lr=1e-3)
+    run.opt.param_groups[0]["momentum"] = 1.3
+    report, _ = failing(run, steps=600)
+    assert report.cause == "instability" and "momentum is 1.3" in report.summary
+    assert "optimizer settings in range (momentum 0.9)" in str(report)
 
 
 def test_unlucky_draws_are_not_blamed_on_the_data():

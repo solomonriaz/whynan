@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "whynan"
+description = "Finds out why PyTorch training blew up, by replaying the last steps exactly and changing one thing at a time."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Solomon Riaz" }]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4"]
+dynamic = ["version"]
+keywords = ["pytorch", "debugging", "nan", "training", "reproducibility", "delta-debugging"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Source = "https://github.com/solomonriaz/whynan"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8", "mypy>=1.13", "numpy"]
+
+[tool.hatch.version]
+path = "src/whynan/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/whynan"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests", "benchmark"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = [
+  "E501",   # the formatter handles code; long strings and tables stay readable on one line
+  "B905", "RUF001", "RUF002", "RUF003", "RUF012", "RUF046", "SIM108",
+]
+
+[tool.mypy]
+packages = ["whynan"]
+mypy_path = "src"
+disallow_untyped_defs = true
+warn_unused_ignores = true

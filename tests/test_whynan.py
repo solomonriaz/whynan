@@ -263,6 +263,27 @@ def test_failures_in_the_backward_pass_point_to_the_forward_line():
     assert report.origin.phase == "backward" and "torch.sqrt" in report.origin.line
 
 
+def test_the_first_infinity_is_found_even_if_the_first_nan_is_a_gradient():
+    """The loss becomes infinite in the forward pass; NaN only appears on the way back."""
+
+    def loss(m, b):
+        return -torch.log(torch.softmax(m.a(b[0]) * b[2][:, None], 1)[:, 0]).mean()
+
+    def tamper(n, b):
+        scale = torch.ones(16)
+        if n == 48:
+            scale[7] = 1e4 if run.model.a(b[0])[7].argmax() else -1e4
+        return (*b, scale)
+
+    run = Run(loss=loss)
+    report, _ = failing(run, tamper)
+    assert (
+        (report.cause, report.examples) == ("data", (7,))
+        and report.origin.explain() == "log of 0"
+        and report.origin.phase == "forward"
+    )
+
+
 def test_exceptions_are_investigated_too():
     def tamper(n, b):
         return (b[0], b[1], torch.tensor([0] * 15 + [9 if n == 60 else 1]))

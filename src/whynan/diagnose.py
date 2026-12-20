@@ -211,8 +211,8 @@ class Detective:
         self.note("the same steps again", f"no failure; the losses differ from step {step} on", True)
         report.cause, report.culprit = "interference", step
         report.summary = (
-            f"something outside the training step. Replaying every step from {self.start.step} reproduces the recorded losses exactly until step {step}, "
-            f"and then does not: the model was changed between steps {step - 1} and {step} by something that is not part of the step."
+            f"something outside the training step. Replaying every step from {self.start.step} reproduces the recorded losses to the last bit "
+            f"until step {step}, and then does not. Before that loss was computed, the model or the optimizer was changed by something that is not part of the step."
         )
         report.advice = "look for code that touches the weights between steps (loading, averaging, evaluation, another process), or a hardware fault."
         self.start.put_back(self.world)

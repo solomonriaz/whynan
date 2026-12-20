@@ -238,16 +238,8 @@ class Tracer(TorchDispatchMode):
     def origin(self) -> tuple[Event, list[Event]] | None:
         """The event that started it, and the chain from there to the first NaN. Infinities that were put in place
         on purpose (a mask) are not to blame for what a later operation makes of them."""
-        first = next((i for i, e in enumerate(self.events) if e.output.nan), None)
-        if first is None:
-            first = next(
-                (
-                    i
-                    for i, e in enumerate(self.events)
-                    if e.op.rstrip("_") + "_" not in DELIBERATE and e.op not in DELIBERATE
-                ),
-                None,
-            )
+        # An infinity that was not asked for comes first, even if the first NaN only appears in the backward pass.
+        first = next((i for i, e in enumerate(self.events) if e.output.nan or e.op not in DELIBERATE), None)
         if first is None:
             return None
         chain = [self.events[first]]

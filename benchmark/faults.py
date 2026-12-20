@@ -356,3 +356,153 @@ def poison(task: str, seed: int) -> tuple[Job, Truth]:
 
     job.on_batch = weigh
     return job, Truth("data", at)
+
+
+# -- held out: written after the rules were frozen ---------------------------------------------------------
+@fault("constant feature", ("prices",), "held out")
+def constant(task: str, seed: int) -> tuple[Job, Truth]:
+    """Features are standardised per batch, and in one batch a feature never varies. No example is to blame."""
+    job = start(task, seed)
+    at, inner = when(job), job.model.loss
+    job.loss = lambda b: inner(((b[0] - b[0].mean(0)) / b[0].std(0), b[1]))
+
+    def spoil(n: int, b: Any) -> Any:
+        if n == at:
+            b[0][:, 2] = 0.0
+        return b
+
+    job.on_batch = spoil
+    return job, Truth("data", at, None, "0 divided by 0")
+
+
+@fault("twins", ("prices",), "held out")
+def twins(task: str, seed: int) -> tuple[Job, Truth]:
+    """A loss on distances between examples, and two examples that are the same: the loss is fine, its gradient
+    is not. Either example alone is harmless."""
+    job = start(task, seed)
+    at, pair = when(job), tuple(sorted(job.rng.sample(range(32), 2)))
+    inner = job.model.loss
+
+    def loss(b: Any) -> torch.Tensor:
+        h = job.model.net[0](b[0])
+        gap = (h[:, None] - h[None]).pow(2).sum(-1)
+        others = ~torch.eye(len(h), dtype=torch.bool)
+        return inner(b) + 0.01 * torch.sqrt(gap[others]).mean()
+
+    def spoil(n: int, b: Any) -> Any:
+        if n == at:
+            b[0][pair[1]] = b[0][pair[0]]
+        return b
+
+    job.loss, job.on_batch = loss, spoil
+    return job, Truth("data", at, pair, "in the gradient")
+
+
+@fault("label out of range", ("pictures",), "held out")
+def label(task: str, seed: int) -> tuple[Job, Truth]:
+    """A fifth class for a classifier with four: an exception instead of a NaN."""
+    job = start(task, seed)
+    at, who = when(job), job.rng.randrange(24)
+
+    def spoil(n: int, b: Any) -> Any:
+        if n == at:
+            b[1][who] = 4
+        return b
+
+    job.on_batch = spoil
+    return job, Truth("data", at, (who,))
+
+
+@fault("flipped bit", ("gpt", "pictures", "prices"), "held out")
+def bit(task: str, seed: int) -> tuple[Job, Truth]:
+    """A memory error: the highest exponent bit of one weight flips between two steps."""
+    job = start(task, seed)
+    at = when(job)
+
+    def meddle(n: int) -> None:
+        if n == at:
+            with torch.no_grad():
+                w = list(job.model.parameters())[-2].view(-1)  # the last layer's weights
+                k = int(w.abs().argmax())
+                w[k : k + 1] = (w[k : k + 1].view(torch.int32) ^ (1 << 30)).view(torch.float32)
+
+    job.between = meddle
+    return job, Truth("interference", at)
+
+
+@fault("damaged optimizer state", ("gpt", "pictures", "prices"), "held out")
+def moments(task: str, seed: int) -> tuple[Job, Truth]:
+    """Not the weights but Adam's second moments are overwritten with a negative number."""
+    job = start(task, seed)
+    at = when(job)
+
+    def meddle(n: int) -> None:
+        if n == at:
+            state = job.optimizer.state[next(iter(job.model.parameters()))]
+            state["exp_avg_sq"].view(-1)[0] = -1.0
+
+    job.between = meddle
+    return job, Truth("interference", at)
+
+
+@fault("confident mistake", ("pictures",), "held out")
+def confident(task: str, seed: int) -> tuple[Job, Truth]:
+    """A hand-written cross-entropy, log(softmax(x)), and one wildly scaled, mislabelled picture: the probability
+    of its label underflows to 0."""
+    job = start(task, seed)
+    at, who = when(job), job.rng.randrange(24)
+
+    def loss(b: Any) -> torch.Tensor:
+        logits = job.model.head(job.model.features(b[0]).flatten(1)) * b[2][:, None]
+        return -torch.log(torch.softmax(logits, 1)[torch.arange(len(b[1])), b[1]]).mean()
+
+    def spoil(n: int, b: Any) -> Any:
+        scale = torch.ones(len(b[1]))
+        if n == at:
+            scale[who] = -1000.0
+        return (*b, scale)
+
+    job.loss, job.on_batch = loss, spoil
+    return job, Truth("data", at, (who,), "log of 0")
+
+
+@fault("wrong schedule from some step on", ("gpt", "pictures"), "held out")
+def restart(task: str, seed: int) -> tuple[Job, Truth]:
+    """The learning rate is multiplied by a billion and stays there."""
+    job = start(task, seed, optimizer="sgd", lr=0.05)
+    at = when(job)
+    job.schedule = lambda n: 0.05 * (1e9 if n >= at else 1)
+    return job, Truth("learning rate", at)
+
+
+@fault("momentum above one", ("gpt", "pictures", "prices"), "held out")
+def momentum(task: str, seed: int) -> tuple[Job, Truth]:
+    """Not the learning rate but another setting is wrong from the start. No batch is to blame."""
+    job = start(task, seed, optimizer="sgd", lr=0.05)
+    if task == "pictures":
+        net = job.model.features = nn.Sequential(*(m for m in job.model.features if not isinstance(m, nn.BatchNorm2d)))
+        job.loss = lambda b: ((job.model.head(net(b[0]).flatten(1)) - F.one_hot(b[1], 4)) ** 2).mean()
+    for g in job.optimizer.param_groups:
+        g["momentum"] = 1.6
+    return job, Truth("instability")
+
+
+@fault("temperature in half precision", ("gpt", "pictures"), "held out")
+def temperature(task: str, seed: int) -> tuple[Job, Truth]:
+    """Logits are sharpened a little more every step, and at some point no longer fit into float16."""
+    job = start(task, seed)
+    job.autocast = torch.float16
+
+    def loss(b: Any) -> torch.Tensor:
+        *data, t = b
+        if task == "gpt":
+            logits, y = job.model(data[0], data[2]).flatten(0, 1), data[1].flatten()
+        else:
+            logits, y = job.model.head(job.model.features(data[0]).flatten(1)), data[1]
+        return F.cross_entropy(logits * t.mean().to(logits.dtype), y, ignore_index=-100) / t.mean()
+
+    def sharpen(n: int, b: Any) -> Any:
+        return (*b, torch.full((size(b),), 200.0 * 1.04**n))
+
+    job.loss, job.on_batch = loss, sharpen
+    return job, Truth("precision")

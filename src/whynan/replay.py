@@ -11,7 +11,7 @@ from typing import Any
 import torch
 from torch.utils._pytree import tree_flatten, tree_map
 
-from .state import Batch, Record, Snapshot, Step, World, apply_settings
+from .state import Batch, Record, Settings, Snapshot, Step, World, apply_settings
 
 Change = Callable[[World], AbstractContextManager[Any]]
 
@@ -62,6 +62,49 @@ def scale_learning_rate(factor: float) -> Change:
         yield from _before_update(world, lower, back)
 
     return change
+
+
+def _repaired(key: str, value: Any) -> Any:
+    """A value in range for an optimizer setting, or None if ``value`` is in range already. Setting a param group's
+    entries directly bypasses the checks that the optimizer's constructor makes."""
+    if key == "momentum" and isinstance(value, (int, float)) and not 0 <= value < 1:
+        return 0.9
+    if key == "betas" and isinstance(value, (tuple, list)) and not all(0 <= b < 1 for b in value):
+        return type(value)(b if 0 <= b < 1 else d for b, d in zip(value, (0.9, 0.999)))
+    if key in ("lr", "eps", "weight_decay") and isinstance(value, (int, float)) and value < 0:
+        return 0.0 if key == "weight_decay" else -value
+    return None
+
+
+def out_of_range(saved: Settings) -> list[tuple[str, Any, Any]]:
+    """Optimizer settings that no optimizer can work with, as (name, value, value in range), each named once."""
+    found: dict[str, tuple[str, Any, Any]] = {}
+    for groups in saved:
+        for g in groups:
+            for k, v in g.items():
+                fixed = _repaired(k, v)
+                if fixed is not None:
+                    found.setdefault(k, (k, v, fixed))
+    return list(found.values())
+
+
+@contextmanager
+def settings_in_range(world: World) -> Iterator[None]:
+    """Every optimizer setting that is out of range replaced, for the update only, by a usual value."""
+    kept: dict[int, list[dict[str, Any]]] = {}
+
+    def repair(opt: torch.optim.Optimizer) -> None:
+        kept[id(opt)] = []
+        for g in opt.param_groups:
+            old = {k: v for k, v in g.items() if k != "params" and _repaired(k, v) is not None}
+            kept[id(opt)].append(old)
+            g.update({k: _repaired(k, v) for k, v in old.items()})
+
+    def back(opt: torch.optim.Optimizer) -> None:
+        for g, old in zip(opt.param_groups, kept[id(opt)]):
+            g.update(old)
+
+    yield from _before_update(world, repair, back)
 
 
 @contextmanager
